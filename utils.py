@@ -167,7 +167,7 @@ def connect_db(collection_name: str):
     mongoPort = os.getenv('MONGO_PORT', default='27018')
     mongoUser = os.getenv('MONGO_USER')
     mongoPass = os.getenv('MONGO_PASS')
-    mongoAuthSrc = os.getenv('MONGO_UTH_SRC', default='admin')
+    mongoAuthSrc = os.getenv('MONGO_AUTH_SRC', default='admin')
     mongoDb = os.getenv('MONGO_DB', default='oeb-research-software')
 
     if collection_name == 'alambique':

@@ -1,3 +1,6 @@
+# Database parameters come from the local .env (see .env.example); they are never baked into the image.
+#   docker compose run --rm sourceforge-importer              # fresh run
+#   docker compose run --rm sourceforge-importer --resume -l INFO
 services:
   sourceforge-importer:
     image: ghcr.io/inab/sourceforge-importer:latest
@@ -5,3 +8,8 @@ services:
     restart: "no"
     env_file:
       - .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # Checkpoint and cache, so --resume works across runs
+      - ./data:/data

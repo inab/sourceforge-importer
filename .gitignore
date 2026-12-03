@@ -1,0 +1,13 @@
+# Secrets: database parameters live in a local .env passed at run time
+.env
+.env.*
+!.env.example
+
+# Run state (checkpoint, HTML cache, counters)
+cache/
+processed_sourceforge_projects.json
+sourceforge_project_count.txt
+
+__pycache__/
+*.py[cod]
+.DS_Store
