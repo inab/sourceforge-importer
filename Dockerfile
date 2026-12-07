@@ -25,4 +25,4 @@ USER importer
 # Database parameters are NOT in the image: pass them at run time with
 #   docker run --env-file .env ...
 ENTRYPOINT ["python3", "/app/main.py"]
-CMD ["-l", "DEBUG"]
+CMD ["-l", "INFO"]
